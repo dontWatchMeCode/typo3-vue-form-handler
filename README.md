@@ -2,7 +2,7 @@
 
 Prototype multi-step booking form built with Vue 3, TypeScript and Vite, embedded in TYPO3 pages through data attributes.
 
-A backend is required. Read [Known limitations](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/known-limitations.md) before using it with real booking data.
+The form needs a backend that accepts its [request format](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/form-and-api.md). Read the [known limitations](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/known-limitations.md) before using it with real booking data.
 
 ## Run
 
@@ -12,7 +12,7 @@ npm run dev
 npm run build
 ```
 
-`npm run dev` serves the demo at <http://localhost:5173>. The build writes `dist/booking-app.js`, lazy page chunks in `dist/chunks/` and styles in `dist/assets/`.
+`npm run dev` serves the demo at <http://localhost:5173> and binds to all network interfaces. The build writes `dist/booking-app.js`, lazy page chunks in `dist/chunks/` and styles in `dist/assets/`.
 
 ## Embed
 
@@ -30,4 +30,4 @@ Load the generated stylesheet and `booking-app.js` in the TYPO3 template before 
 - [Form and API](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/form-and-api.md): steps, validation, request format, persistence, new page components.
 - [Known limitations](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/known-limitations.md): open issues, security notes, accessibility gaps.
 
-MIT
+MIT (no separate `LICENSE` file is included).
