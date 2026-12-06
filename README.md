@@ -30,4 +30,6 @@ Load the generated stylesheet and `booking-app.js` in the TYPO3 template before 
 - [Form and API](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/form-and-api.md): steps, validation, request format, persistence, new page components.
 - [Known limitations](https://github.com/dontWatchMeCode/typo3-vue-form-handler/blob/main/docs/known-limitations.md): open issues, security notes, accessibility gaps.
 
-MIT (no separate `LICENSE` file is included).
+## License
+
+MIT
